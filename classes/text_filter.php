@@ -20,6 +20,7 @@
  * @author      valery.fremaux <valery.fremaux@gmail.com>
  * @copyright   2010 onwards Valery Fremaux (http://www.mylearningfactory.com)
  */
+
 namespace filter_searchmarks;
 
 // Abusive PSR12 rule : adds useless spaces in string concatenation.
