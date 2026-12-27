@@ -22,6 +22,10 @@
  */
 namespace filter_searchmarks;
 
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+
 /**
  * Implementation of the Moodle filter API for the searchmarks filter.
  * @package    filter_searchmarks
