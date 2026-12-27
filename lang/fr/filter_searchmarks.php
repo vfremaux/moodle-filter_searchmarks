@@ -26,5 +26,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+
 $string['filtername'] = 'Marques de recherche';
 $string['privacy:metadata'] = 'Le filtre marques de recherche ne détient aucune donnée personnelle.';
