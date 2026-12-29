@@ -15,10 +15,12 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
+ * Text filter of the filter_searchmarks plugin.
+ *
  * @package     filter_searchmarks
- * @category    filter
  * @author      valery.fremaux <valery.fremaux@gmail.com>
  * @copyright   2010 onwards Valery Fremaux (http://www.mylearningfactory.com)
+ * @license http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
 namespace filter_searchmarks;
@@ -26,6 +28,7 @@ namespace filter_searchmarks;
 // Abusive PSR12 rule : adds useless spaces in string concatenation.
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+// phpcs:disable moodle.Commenting.ValidTags.Invalid
 
 /**
  * Implementation of the Moodle filter API for the searchmarks filter.
@@ -48,8 +51,9 @@ class text_filter extends \core_filters\text_filter {
      * @param string $text to be processed by the text
      * @param array $options filter options
      * @return string text after processing
+     * @SuppressWarnings(PHPMD.UnusedFormalParameter)
      */
-    public function filter($text, array $options = array()) {
+    public function filter($text, array $options = []) {
         global $SESSION;
 
         if (!empty($SESSION->lastsearch)) {

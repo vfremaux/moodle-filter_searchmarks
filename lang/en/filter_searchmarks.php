@@ -1,5 +1,4 @@
 <?php
-
 // This file is part of Moodle - http://moodle.org/
 //
 // Moodle is free software: you can redistribute it and/or modify
@@ -18,7 +17,7 @@
 /**
  * Strings for filter_searchmarks
  *
- * @package    filter
+ * @package    filter_searchmarks
  * @subpackage searchmarks
  * @copyright  2010 Valery Fremaux <valey@activeprolearn.com>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later

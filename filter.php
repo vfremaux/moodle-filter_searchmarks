@@ -17,10 +17,11 @@
 /**
  * Filter converting URLs in the text to HTML links
  *
- * @package    filter
+ * @package    filter_searchmarks
  * @subpackage searchmarks
  * @author      valery.fremaux <valery.fremaux@gmail.com>
  * @copyright   2010 onwards Valery Fremaux (http://www.mylearningfactory.com)
+ * @license http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
 defined('MOODLE_INTERNAL') || die;
