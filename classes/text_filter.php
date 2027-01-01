@@ -35,7 +35,6 @@ namespace filter_searchmarks;
  * @package    filter_searchmarks
  */
 class text_filter extends \core_filters\text_filter {
-
     /**
      * @var array global configuration for this filter
      *
@@ -76,5 +75,4 @@ class text_filter extends \core_filters\text_filter {
 
         return $text;
     }
-
 }
